@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <robot name="d1h_description" xmlns:xacro="http://www.ros.org/wiki/xacro">
-  <xacro:macro name="d1h_base" params="name x_offset">
+  <xacro:macro name="d1h_base" params="name x_offset graphite:=false">
+    <xacro:property name="base_mesh" value="${'base_link_graphite.obj' if graphite else 'base_link.STL'}" />
+    <xacro:property name="face_mesh" value="${'face_link_graphite.obj' if graphite else 'face_link.STL'}" />
+    <xacro:property name="locking_mesh" value="${'locking_graphite.obj' if graphite else 'locking.STL'}" />
+    <xacro:property name="hip_rgba" value="${'0.203922 0.219608 0.235294 1' if graphite else '0.75294 0.75294 0.75294 1'}" />
+    <xacro:property name="thigh_rgba" value="${'0.223529 0.231373 0.250980 1' if graphite else '0.75294 0.75294 0.75294 1'}" />
+    <xacro:property name="calf_rgba" value="${'0.505882 0.525490 0.549020 1' if graphite else '0.75294 0.75294 0.75294 1'}" />
+    <xacro:property name="l_foot_rgba" value="${'0.133333 0.145098 0.160784 1' if graphite else '0.89804 0.91765 0.92941 1'}" />
+    <xacro:property name="r_foot_rgba" value="${'0.133333 0.145098 0.160784 1' if graphite else '1 1 1 1'}" />
     <!-- Base link -->
     <link name="${name}_base_link">
       <inertial>
@@ -11,10 +19,16 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://d1h_description/meshes/base_link.STL" />
+          <mesh filename="package://d1h_description/meshes/${base_mesh}" />
         </geometry>
         <material name="${name}_base_link_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <xacro:if value="${graphite}">
+            <color rgba="1 1 1 1" />
+            <texture filename="package://d1h_description/textures/d1_graphite.png" />
+          </xacro:if>
+          <xacro:unless value="${graphite}">
+            <color rgba="0.75294 0.75294 0.75294 1" />
+          </xacro:unless>
         </material>
       </visual>
       <collision>
@@ -48,10 +62,16 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://d1h_description/meshes/face_link.STL" />
+          <mesh filename="package://d1h_description/meshes/${face_mesh}" />
         </geometry>
         <material name="${name}_face_link_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <xacro:if value="${graphite}">
+            <color rgba="1 1 1 1" />
+            <texture filename="package://d1h_description/textures/d1_graphite.png" />
+          </xacro:if>
+          <xacro:unless value="${graphite}">
+            <color rgba="0.75294 0.75294 0.75294 1" />
+          </xacro:unless>
         </material>
       </visual>
       <collision>
@@ -85,10 +105,16 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://d1h_description/meshes/locking.STL" />
+          <mesh filename="package://d1h_description/meshes/${locking_mesh}" />
         </geometry>
         <material name="${name}_locking_link_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <xacro:if value="${graphite}">
+            <color rgba="1 1 1 1" />
+            <texture filename="package://d1h_description/textures/d1_graphite.png" />
+          </xacro:if>
+          <xacro:unless value="${graphite}">
+            <color rgba="0.75294 0.75294 0.75294 1" />
+          </xacro:unless>
         </material>
       </visual>
      <collision>
@@ -125,7 +151,7 @@
           <mesh filename="package://d1h_description/meshes/l_hip.STL" />
         </geometry>
         <material name="${name}L_hip_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${hip_rgba}" />
         </material>
       </visual>
     </link>
@@ -153,7 +179,7 @@
           <mesh filename="package://d1h_description/meshes/l_thigh.STL" />
         </geometry>
         <material name="${name}L_thigh_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${thigh_rgba}" />
         </material>
       </visual>
       <collision>
@@ -187,7 +213,7 @@
           <mesh filename="package://d1h_description/meshes/l_calf.STL" />
         </geometry>
         <material name="${name}L_calf_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${calf_rgba}" />
         </material>
       </visual>
       <collision>
@@ -221,7 +247,7 @@
           <mesh filename="package://d1h_description/meshes/l_foot.STL" />
         </geometry>
         <material name="${name}L_foot_material">
-          <color rgba="0.89804 0.91765 0.92941 1" />
+          <color rgba="${l_foot_rgba}" />
         </material>
       </visual>
       <collision>
@@ -255,7 +281,7 @@
           <mesh filename="package://d1h_description/meshes/r_hip.STL" />
         </geometry>
         <material name="${name}R_hip_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${hip_rgba}" />
         </material>
       </visual>
     </link>
@@ -283,7 +309,7 @@
           <mesh filename="package://d1h_description/meshes/r_thigh.STL" />
         </geometry>
         <material name="${name}R_thigh_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${thigh_rgba}" />
         </material>
       </visual>
       <collision>
@@ -317,7 +343,7 @@
           <mesh filename="package://d1h_description/meshes/r_calf.STL" />
         </geometry>
         <material name="${name}R_calf_material">
-          <color rgba="0.75294 0.75294 0.75294 1" />
+          <color rgba="${calf_rgba}" />
         </material>
       </visual>
       <collision>
@@ -351,7 +377,7 @@
           <mesh filename="package://d1h_description/meshes/r_foot.STL" />
         </geometry>
         <material name="${name}R_foot_material">
-          <color rgba="1 1 1 1" />
+          <color rgba="${r_foot_rgba}" />
         </material>
       </visual>
       <collision>

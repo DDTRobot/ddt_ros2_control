@@ -2,6 +2,7 @@
 <robot name="d1_description"
     xmlns:xacro="http://www.ros.org/wiki/xacro">
     <xacro:arg name="hw_env" default="none" />
+    <xacro:arg name="graphite" default="true" />
 
     <xacro:include filename="$(find d1_description)/xacro/ros2control.xacro"/>
     <xacro:ros2control hw_env="$(arg hw_env)" />
@@ -47,6 +48,6 @@
         <origin rpy="0 0 0" xyz="0 0 0"/>
     </joint>
 
-    <xacro:d1h_base name="F" x_offset="0.1875"/>
-    <xacro:d1h_base name="R" x_offset="-0.1875"/>
+    <xacro:d1h_base name="F" x_offset="0.1875" graphite="$(arg graphite)"/>
+    <xacro:d1h_base name="R" x_offset="-0.1875" graphite="$(arg graphite)"/>
 </robot>

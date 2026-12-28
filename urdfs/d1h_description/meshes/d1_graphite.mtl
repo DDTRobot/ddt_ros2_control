@@ -1,0 +1,6 @@
+newmtl d1_graphite
+Kd 1 1 1
+Ks .15 .15 .15
+Ns 32
+d 1.0
+map_Kd ../textures/d1_graphite.png
