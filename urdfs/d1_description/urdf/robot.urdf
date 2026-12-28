@@ -38,10 +38,11 @@
     <visual name="F_base_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/base_link.STL"/>
+        <mesh filename="package://d1h_description/meshes/base_link_graphite.obj"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="F_base_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="F_base_link_collision">
@@ -73,10 +74,11 @@
     <visual name="F_face_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/face_link.STL"/>
+        <mesh filename="package://d1h_description/meshes/face_link_graphite.obj"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="F_face_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="F_face_link_collision">
@@ -103,10 +105,11 @@
     <visual name="F_locking_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/locking.STL"/>
+        <mesh filename="package://d1h_description/meshes/locking_graphite.obj"/>
       </geometry>
-      <material name="">
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="F_locking_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="F_locking_link_collision">
@@ -135,8 +138,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_hip.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FL_hip_material">
+        <color rgba="0.203922 0.219608 0.235294 1"/>
       </material>
     </visual>
   </link>
@@ -161,8 +164,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_thigh.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FL_thigh_material">
+        <color rgba="0.223529 0.231373 0.250980 1"/>
       </material>
     </visual>
     <collision name="FL_thigh_collision">
@@ -194,8 +197,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_calf.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FL_calf_material">
+        <color rgba="0.505882 0.525490 0.549020 1"/>
       </material>
     </visual>
     <collision name="FL_calf_collision">
@@ -226,8 +229,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_foot.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.89804 0.91765 0.92941 1"/>
+      <material name="FL_foot_material">
+        <color rgba="0.133333 0.145098 0.160784 1"/>
       </material>
     </visual>
     <collision name="FL_foot_collision">
@@ -258,8 +261,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_hip.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FR_hip_material">
+        <color rgba="0.203922 0.219608 0.235294 1"/>
       </material>
     </visual>
   </link>
@@ -284,8 +287,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_thigh.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FR_thigh_material">
+        <color rgba="0.223529 0.231373 0.250980 1"/>
       </material>
     </visual>
     <collision name="FR_thigh_collision">
@@ -316,8 +319,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_calf.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="FR_calf_material">
+        <color rgba="0.505882 0.525490 0.549020 1"/>
       </material>
     </visual>
     <collision name="FR_calf_collision">
@@ -348,8 +351,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_foot.STL"/>
       </geometry>
-      <material>
-        <color rgba="1 1 1 1"/>
+      <material name="FR_foot_material">
+        <color rgba="0.133333 0.145098 0.160784 1"/>
       </material>
     </visual>
     <collision name="FR_foot_collision">
@@ -378,10 +381,11 @@
     <visual name="R_base_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/base_link.STL"/>
+        <mesh filename="package://d1h_description/meshes/base_link_graphite.obj"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="R_base_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="R_base_link_collision">
@@ -413,10 +417,11 @@
     <visual name="R_face_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/face_link.STL"/>
+        <mesh filename="package://d1h_description/meshes/face_link_graphite.obj"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="R_face_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="R_face_link_collision">
@@ -443,10 +448,11 @@
     <visual name="R_locking_link_visual">
       <origin rpy="0 0 0" xyz="0 0 0"/>
       <geometry>
-        <mesh filename="package://d1h_description/meshes/locking.STL"/>
+        <mesh filename="package://d1h_description/meshes/locking_graphite.obj"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="R_locking_link_material">
+        <color rgba="1 1 1 1"/>
+        <texture filename="package://d1h_description/textures/d1_graphite.png"/>
       </material>
     </visual>
     <collision name="R_locking_link_collision">
@@ -475,8 +481,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_hip.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RL_hip_material">
+        <color rgba="0.203922 0.219608 0.235294 1"/>
       </material>
     </visual>
   </link>
@@ -501,8 +507,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_thigh.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RL_thigh_material">
+        <color rgba="0.223529 0.231373 0.250980 1"/>
       </material>
     </visual>
     <collision name="RL_thigh_collision">
@@ -533,8 +539,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_calf.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RL_calf_material">
+        <color rgba="0.505882 0.525490 0.549020 1"/>
       </material>
     </visual>
     <collision name="RL_calf_collision">
@@ -565,8 +571,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/l_foot.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.89804 0.91765 0.92941 1"/>
+      <material name="RL_foot_material">
+        <color rgba="0.133333 0.145098 0.160784 1"/>
       </material>
     </visual>
     <collision name="RL_foot_collision">
@@ -597,8 +603,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_hip.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RR_hip_material">
+        <color rgba="0.203922 0.219608 0.235294 1"/>
       </material>
     </visual>
   </link>
@@ -623,8 +629,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_thigh.STL"/>
       </geometry>
-      <material name="">
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RR_thigh_material">
+        <color rgba="0.223529 0.231373 0.250980 1"/>
       </material>
     </visual>
     <collision name="RR_thigh_collision">
@@ -655,8 +661,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_calf.STL"/>
       </geometry>
-      <material>
-        <color rgba="0.75294 0.75294 0.75294 1"/>
+      <material name="RR_calf_material">
+        <color rgba="0.505882 0.525490 0.549020 1"/>
       </material>
     </visual>
     <collision name="RR_calf_collision">
@@ -687,8 +693,8 @@
       <geometry>
         <mesh filename="package://d1h_description/meshes/r_foot.STL"/>
       </geometry>
-      <material>
-        <color rgba="1 1 1 1"/>
+      <material name="RR_foot_material">
+        <color rgba="0.133333 0.145098 0.160784 1"/>
       </material>
     </visual>
     <collision name="RR_foot_collision">

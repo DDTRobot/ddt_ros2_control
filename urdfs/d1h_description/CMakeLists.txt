@@ -3,6 +3,7 @@ project(d1h_description)
 set(INSTALL_DIRS
   meshes
   mujoco
+  textures
   urdf
   xacro
 )
