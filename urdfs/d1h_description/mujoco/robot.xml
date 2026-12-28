@@ -35,7 +35,7 @@
     </asset>
 
     <worldbody>
-        <body name="base_link" pos="0 0 0.8" childclass="d1">
+        <body name="base_link" pos="0 0 0.8" childclass="d1h">
             <site name="trunk_imu" size="0.01"/>
             <joint name="floating_base_joint" type="free" limited="false" actuatorfrclimited="false"/>
 
